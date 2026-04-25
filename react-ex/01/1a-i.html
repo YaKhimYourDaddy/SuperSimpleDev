@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+    <script src="https://unpkg.com/supersimpledev/dayjs.js"></script>
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+      const ex01a = (
+      <div>
+        <p>ex01a</p>
+        <button>Good job!</button>
+      </div>
+    );
+    const ex01b = (
+      <div>
+        <p>ex01b</p>
+        <p>my name is K</p>
+      </div>
+    );
+    const ex01c = (
+      <div>
+        <p>ex01c</p>
+        <p>socks</p>
+        <p>price: $10</p>
+        <button>add to cart</button>
+      </div>
+    );
+    const productCost = 10 + 2 * 8;
+    const ex01e = (
+      <div>
+        <p>ex01e</p>
+        <p>cost: ${productCost}</p>
+      </div>
+    );
+    const shippingCost = 5;
+    const ex01f = (
+      <div>
+        <p>ex01f</p>
+        <p>product cost: ${productCost}</p>
+        <p>shipping cost: ${shippingCost}</p>
+        <p>total cost: ${productCost + shippingCost}</p>
+        <button>place your order</button>
+      </div>
+    );
+    const ex01h = (
+      <div>
+        <p>ex01h</p>
+        <p>today is {dayjs().format('MMMM D')}</p>
+      </div>
+    );
+    const ex01i = (
+      <div>
+        <p>ex01i</p>
+        <p>current time: {dayjs().format('HH:mm:ss')}</p>
+      </div>
+    );
+      const container = document.querySelector('.js-container');
+      ReactDOM.createRoot(container).render(ex01i);
+    </script>
+  </body>
+</html>
